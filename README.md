@@ -26,6 +26,3 @@ Open any notebook and use **Run All**. The outputs included in the notebooks are
 - Tips: [previous Waiter Tips Prediction project](https://github.com/viktoryamargaryan/Waiter-Tips-Prediction-), 244 restaurant bills; the original CSV is included.
 - Diabetes, Iris, Wine: real datasets packaged with [scikit-learn](https://scikit-learn.org/stable/datasets/toy_dataset.html). No external download is necessary.
 
-## Notes
-
-These notebooks are educational examples intended for review, practice and independent explanation. Fixed random seeds make results reproducible. Numbers can vary slightly with library versions. Model scores are illustrative, not production guarantees.
