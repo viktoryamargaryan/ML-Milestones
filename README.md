@@ -28,4 +28,4 @@ Open any notebook and use **Run All**. The outputs included in the notebooks are
 
 ## Notes
 
-These notebooks are educational examples, prepared with AI assistance and intended for review, practice and independent explanation. Fixed random seeds make results reproducible. Numbers can vary slightly with library versions. Model scores are illustrative, not production guarantees.
+These notebooks are educational examples intended for review, practice and independent explanation. Fixed random seeds make results reproducible. Numbers can vary slightly with library versions. Model scores are illustrative, not production guarantees.
